@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Box Hand with Palm</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .hand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .fingers {
+            display: flex;
+            gap: 10px;
+        }
+
+        .finger {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: 5px;
+        }
+
+        .square {
+            width: 30px;
+            height: 30px;
+            background-color: #4a90e2;
+        }
+
+        /* .thumb .square:nth-child(n+3),
+        .pinky .square:nth-child(n+3) {
+            display: none; */
+        /* } */
+
+        /* .index .square:nth-child(n+4),
+        .ring .square:nth-child(n+4) {
+            display: none;
+        } */
+
+        .palm {
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            width: 200px;
+            height: 200px;
+            background-color: #4a90e2;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hand">
+        <div class="fingers">
+            <div class="finger thumb">
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+            </div>
+            <div class="finger index">
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+            </div>
+            <div class="finger middle">
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+            </div>
+            <div class="finger ring">
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+            </div>
+            <div class="finger pinky">
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+                <div class="square"></div>
+            </div>
+        </div>
+        <!-- <div class="palm">Fuck You </div> -->
+    </div>
+
+</body>
+
+</html>

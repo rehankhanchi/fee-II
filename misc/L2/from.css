@@ -1,0 +1,88 @@
+body {
+    background: #f4f7fa;
+    font-family: Arial, sans-serif;
+}
+form {
+    background: #fff;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 30px 40px 20px 40px;
+    border-radius: 10px;
+    border: 4px double #0078d7;
+}
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 24px;
+}
+table {
+    width: 100%;
+}
+td {
+    padding: 10px 0;
+}
+label {
+    font-weight: 500;
+    color: #222;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 15px;
+    transition: border 0.2s;
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+    border: 1.5px solid #0078d7;
+    outline: none;
+}
+input[type="radio"] {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+button[type="submit"],
+button[type="reset"] {
+    background: #0078d7;
+    color: #fff;
+    border: none;
+    padding: 8px 22px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 0 8px;
+    transition: background 0.2s;
+}
+button[type="reset"] {
+    background: #888;
+}
+button[type="submit"]:hover {
+    background: #0085e3;
+}
+button[type="reset"]:hover {
+    background: #7a7878;
+}
+@media (max-width: 500px) {
+    form {
+        padding: 20px 10px;
+    }
+}
+.range-value {
+    display: inline-block;
+    min-width: 32px;
+    text-align: center;
+    font-weight: bold;
+    color: #0078d7;
+}

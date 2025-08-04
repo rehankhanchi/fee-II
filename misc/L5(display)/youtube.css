@@ -1,0 +1,90 @@
+body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+ }
+
+ .yt-navbar {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     background: #fff;
+     height: 56px;
+     border-bottom: 1px solid #e5e5e5;
+     padding: 0 16px;
+ }
+
+ .yt-navbar .left {
+     display: flex;
+     align-items: center;
+ }
+
+ .yt-navbar .menu-icon {
+     font-size: 24px;
+     cursor: pointer;
+     margin-right: 16px;
+ }
+
+ .yt-navbar .logo {
+     height: 24px;
+ }
+
+ .yt-navbar .center {
+     flex: 1;
+     display: flex;
+     justify-content: center;
+ }
+
+ .yt-navbar .search-bar {
+     display: flex;
+     width: 500px;
+     max-width: 100%;
+ }
+
+ .yt-navbar input[type="text"] {
+     width: 100%;
+     padding: 8px 12px;
+     border: 1px solid #ccc;
+     border-right: none;
+     border-radius: 2px 0 0 2px;
+     font-size: 16px;
+     outline: none;
+ }
+
+ .yt-navbar .search-btn {
+     background: #f8f8f8;
+     border: 1px solid #ccc;
+     border-left: none;
+     border-radius: 0 2px 2px 0;
+     padding: 0 16px;
+     cursor: pointer;
+     font-size: 18px;
+ }
+
+ .yt-navbar .right {
+     display: flex;
+     align-items: center;
+     gap: 20px;
+ }
+
+ .yt-navbar .icon-btn {
+     background: none;
+     border: none;
+     cursor: pointer;
+     font-size: 22px;
+     color: #606060;
+ }
+
+ .yt-navbar .avatar {
+     width: 32px;
+     height: 32px;
+     border-radius: 50%;
+     background: #ccc;
+ }
+
+ .sidebar ul li {
+     transition: 0.3s;
+ }
+
+ .sidebar ul li:hover {
+     background-color: #ece0e0;
+ }

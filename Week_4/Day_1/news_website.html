@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Daily News</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background: #0d1b2a;
+            color: #fff;
+            padding: 1rem;
+            height: 15vh
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 4fr 1fr;
+            gap: 1rem;
+            padding: 2rem;
+            height: 60vh;
+        }
+
+        footer {
+            background: #0b1c2d;
+            color: #fff;
+            padding: 1rem;
+        }
+
+        h1 {
+            font-size: xx-large;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1rem;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        article {
+            border-bottom: 1px solid #9a9797c5;
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+        }
+
+        aside {
+            background: #f5f5f5;
+            padding: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Daily News</h1>
+        <nav aria-label="Primary">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">World</a></li>
+                <li><a href="#">Tech</a></li>
+                <li><a href="#">Sports</a></li>
+            </ul>
+    </header>
+
+    <main>
+        <section>
+            <h1>Latest News</h1><br>
+            <article>
+                <h2>Japan Unveils 600 km/h Maglev Train</h2>
+                <p>Japan’s newest magnetic-levitation rail line promises to cut Tokyo–Osaka travel time to just 67
+                    minutes—fast, quiet, and greener than ever.</p>
+            </article>
+
+            <article>
+                <h2>James Webb Spots Possible Water Plume on Europa</h2>
+                <p>Scientists are buzzing after the telescope detected a 200-kilometre vapor plume erupting from
+                    Jupiter’s icy moon, hinting at an underground ocean.</p>
+            </article>
+        </section>
+
+        <aside>
+            <h3>Trending Topics</h3>
+            <ul>
+                <li>Climate Action Now</li>
+                <li>AI Regulation</li>
+                <li>World Cup 2026</li>
+                <li>Space Tourism</li>
+            </ul>
+        </aside>
+    </main>
+
+
+    <footer>
+        <p>Connect with us</p>
+        <nav aria-label="Social">
+            <a href="#"> Twitter</a> |
+            <a href="#"> Instagram</a> |
+            <a href="#"> YouTube</a>
+        </nav>
+        <small>&copy; 2025 Daily News</small>
+    </footer>
+
+</body>
+
+</html>
